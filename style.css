@@ -46,3 +46,4 @@ footer{padding:32px 22px;text-align:center;color:var(--muted);border-top:1px sol
 footer a{color:var(--teal)}
 .age{font-size:2.2rem;border:3px solid var(--pink);border-radius:50%;width:92px;height:92px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:var(--pink);font-family:'Orbitron',sans-serif;font-weight:900}
 @media(max-width:600px){.hero{padding-top:44px}section{padding:38px 16px}}
+.hero-quote{max-width:640px;margin:18px auto 0;text-align:center;font-style:italic;font-size:1.05rem;color:var(--gold)}
