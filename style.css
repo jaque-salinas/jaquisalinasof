@@ -79,3 +79,11 @@ a,button,.btn{cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAw
   .card,.gallery figure,.gallery figure img,.btn{transition:none}
   html{scroll-behavior:auto}
 }
+
+/* --- Selector de idioma ES · EN · DE · PT · ZH --- */
+.nav{flex-wrap:wrap;gap:10px 18px}
+.lang-switch{display:flex;align-items:center;gap:6px}
+.lang-switch button{background:transparent;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-family:'Orbitron',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.08em;padding:6px 9px}
+.lang-switch button:hover{color:var(--teal);border-color:var(--teal)}
+.lang-switch button.active{background:var(--pink);border-color:var(--pink);color:#fff}
+.lang-switch button:not(:last-child)::after{content:"\00b7";margin-left:8px;color:var(--muted)}
